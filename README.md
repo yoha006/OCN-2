@@ -1,4 +1,3 @@
-# Voltage---Current-Characteristics-of-LED/LASER
 # Fiber Optic LED and LASER Characteristics
 
 ## AIM
@@ -57,27 +56,20 @@ Key points:
 
 ---
 
-## TABULATION LED Characteristics (850 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+## TABULATION 
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
-## TABULATION LASER Characteristics (1310 nm)
+<img width="1024" height="1600" alt="image" src="https://github.com/user-attachments/assets/86912f8f-7233-4f9a-9201-7e39e8ef2303" />
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
 ---
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fce36d74-ffb3-4c0d-a527-ad591adc8914" />
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/8167c7b1-7c56-4db2-9a71-409590a00cc7" />
+
 
 ---
 
